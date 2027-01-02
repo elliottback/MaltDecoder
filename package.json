@@ -42,7 +42,7 @@
     "nyc": "^18.0.0",
     "puppeteer": "^26.3.0",
     "webpack": "^5.114.4",
-    "webpack-cli": "^7.3.3",
+    "webpack-cli": "^8.0.0",
     "zip-webpack-plugin": "^4.0.3",
     "semantic-release": "26.0.3"
   },
